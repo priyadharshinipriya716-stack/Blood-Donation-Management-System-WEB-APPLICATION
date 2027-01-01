@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+</nav>
+<div class="container">
+<h2>Admin Panel</h2>
+
+<!-- LOGIN SECTION -->
+<div id="loginSection">
+    <h3>Admin Login</h3>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+    <p id="error" style="color:red;"></p>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div id="dashboard" style="display:none;">
+    <h3>Registered Donors</h3>
+    <div id="donorList"></div>
+    <button onclick="logout()">Logout</button>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

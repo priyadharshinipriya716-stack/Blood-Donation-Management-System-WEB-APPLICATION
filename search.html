@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="register.html">Register</a>
+<a href="search.html">Search</a>
+</nav>
+
+<div class="container">
+<h2>Search Blood Donor</h2>
+
+<select id="searchBlood">
+<option value="">Select Blood Group</option>
+<option>A+</option>
+<option>B+</option>
+<option>O+</option>
+<option>AB+</option>
+<option>A-</option>
+<option>B-</option>
+<option>O-</option>
+<option>AB-</option>
+</select>
+
+<button onclick="searchDonor()">Search</button>
+
+<br><br>
+
+<table border="1" width="100%">
+<thead>
+<tr>
+<th>Name</th>
+<th>Blood</th>
+<th>Phone</th>
+<th>City</th>
+</tr>
+</thead>
+
+<tbody id="results"></tbody>
+</table>
+
+</div>
+
+</body>
+</html>
